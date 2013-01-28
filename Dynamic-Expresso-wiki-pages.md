@@ -1,1 +1,0 @@
-See [README](https://github.com/davideicardi/DynamicExpresso/blob/master/README.md) for more information.
