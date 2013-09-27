@@ -1,1 +1,12 @@
-See [README](https://github.com/davideicardi/DynamicExpresso/blob/master/README.md) for more information.
+# Dynamic Expresso wiki
+
+## Documentation
+See [README](https://github.com/davideicardi/DynamicExpresso/blob/master/README.md)
+
+## Help and support
+
+If you need help you can try one of the following:
+
+- [FAQ](https://github.com/davideicardi/DynamicExpresso/wiki/FAQ) wiki page
+- Post your questions on stackoverflow.com using dynamic-expresso tag
+- [github official repository](https://github.com/davideicardi/DynamicExpresso)
