@@ -4,8 +4,8 @@ Yes. Dynamic Expresso is licensed using a [MIT license](http://opensource.org/li
 
 > It is possible to write an expresion that work with list/array/enumerable object?
 
-You can only invoke method and property on these objects. Unfortunately for now Dynamic Expresso doesn't support list/enumerables object in expression. You don't have a LINQ support and you cannot iterate. 
-I have already planned to add this feature but I don't have an exact release plan. What you can do for now is to create a custom helper class that internally works with these kind of objects. For an example see: https://github.com/davideicardi/DynamicExpresso/blob/develop/test/DynamicExpresso.UnitTest/CollectionHelperTests.cs
+Yes. From version 0.9 it is possible to execute enumerable extensions method. Unfurtunately only methods that doesn't have lambda or delegate can be used. For example you can use `list.Count()` or `list.Take(3)` but not `list.Where(x => x > 0)`.
+For these cases you can evaluate to use an helper like the one in this example: https://github.com/davideicardi/DynamicExpresso/blob/develop/test/DynamicExpresso.UnitTest/CollectionHelperTests.cs
 
 > It is possible to iterate over a list/array/enumerable?
 
