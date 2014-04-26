@@ -10,3 +10,7 @@ For these cases you can evaluate to use an helper like the one in this example: 
 > It is possible to iterate over a list/array/enumerable?
 
 No. Currently there isn't support for iteration statements (foreach, for, do, while, ...).
+
+> It is possible to set the working context of the expression?
+
+See http://stackoverflow.com/questions/23304321/ability-to-set-the-context-of-the-expression/23308125
