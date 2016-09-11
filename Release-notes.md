@@ -1,5 +1,9 @@
 ## Dynamic Expresso release notes
 
+- 1.3.2
+
+	- #46 Fix: >1 overload params[] methods suit given args (thanks to @repko-artem)
+
 - 1.3.1
 
 	- Improved performance of Interpreter's ctor, thanks to @OmerRaviv
