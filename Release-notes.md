@@ -1,5 +1,9 @@
 ## Dynamic Expresso release notes
 
+- 1.3.3
+
+	- Partial support of `dynamic` (`ExpandoObject`) for get properties and method invocation. See #16 #49 
+
 - 1.3.2
 
 	- #46 Fix: >1 overload params[] methods suit given args (thanks to @repko-artem)
