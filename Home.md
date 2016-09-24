@@ -1,5 +1,10 @@
 ## Documentation
+
 See [README](https://github.com/davideicardi/DynamicExpresso/blob/master/README.md)
+
+## Release notes
+
+See [Release Notes](https://github.com/davideicardi/DynamicExpresso/wiki/Release-notes) wiki page
 
 ## Help and support
 
