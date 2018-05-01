@@ -4,7 +4,7 @@ See [README](https://github.com/davideicardi/DynamicExpresso/blob/master/README.
 
 ## Release notes
 
-See [Release Notes](https://github.com/davideicardi/DynamicExpresso/wiki/Release-notes) wiki page
+See [Releases](https://github.com/davideicardi/DynamicExpresso/releases)
 
 ## Help and support
 
